@@ -53,8 +53,8 @@
       <aside class="col-span-2 bg-[#F0FDF4] p-10">
         <div id="category-Container">
           <h2 class="text-2xl font-bold mb-4 text-[#1F2937] py-10">Categories</h2>
-          <button class="btn rounded-2xl bg-[#15803D] text-white mb-4" onclick="loadCategories()">All Trees</button>
-          <ul id="categoriesList" class="list-none list-inside text-gray-700 space-y-2">
+          <button class="btn rounded-2xl bg-[#15803D] text-white w-full" onclick="loadCategories()">All Trees</button>
+          <ul id="categoriesList" class="cursor-pointer py-1 px-4 rounded-2xl w-full max-w-xs text-center mx-auto">
             <!-- Categories will load here -->
           </ul>
         </div>
@@ -64,6 +64,11 @@
       <div class="choose-container col-span-7">
         <h2 class="text-3xl font-bold text-center py-10 mt-10 text-[#1F2937]">Choose Your Trees</h2>
         <div id="plantsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+          <!-- Spinner Container -->
+          <div id="spinnerContainer" class="flex justify-center my-10 hidden">
+            <span class="loading loading-infinity loading-lg"></span>
+          </div>
           <!-- Plants will load here -->
         </div>
       </div>
@@ -77,26 +82,40 @@
           </ul>
           <div class="flex justify-between items-center mt-4">
             <span class="text-black font-semibold">Total:</span>
-            <span id="cartTotal" class="text-green-600 font-bold">৳0.00</span>
+            <span id="cartTotal" class="text-[#1F2937] font-bold"> ৳  0.00</span>
           </div>
         </div>
       </aside>
     </div>
   </section>
 
+<!-- Modal -->
+<dialog id="categoryModal" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box">
+    <h3 id="modalTitle" class="text-xl font-bold mb-2"></h3>
+    <img id="modalImage" src="" alt="Category Image" class="w-full h-48 object-cover rounded-lg mb-3">
+    <p id="modalPrice" class="font-semibold text-green-700 mb-2"></p>
+    <p id="modalDescription" class="text-gray-700 mb-4"> </p>
+    <div class="modal-action">
+      <button class="btn bg-red-500 text-white" onclick="closeCategoryModal()">Close</button>
+    </div>
+  </div>
+</dialog>
+
+
 <!-- About the Campaign start section here -->
 <section class="bg-[#F0FDF4] py-20">
-  <h2 class="text-center font-bold  text-4xl py-10">About the Campaign</h2>
+  <h2 class="text-center font-bold text-4xl py-10">About the Campaign</h2>
   
-  <div class="flex flex-row justify-end items-center gap-8 px-10"> 
+  <div class="flex flex-col-reverse md:flex-row justify-end items-center gap-8 px-5 md:px-10">
     <!-- Image -->
     <div class="shrink-0">
       <img src="./assets/about.png" alt="About Campaign" 
-           class="w-[400px] h-[350px] object-cover rounded-xl shadow-md" />
+           class="w-full md:w-[400px] h-[350px] object-cover rounded-xl shadow-md" />
     </div>
 
-    <!-- Text (Right side, left aligned) -->
-    <div class="w-[500px] text-left">
+    <!-- Text -->
+    <div class="w-full md:w-[500px] text-left">
       <p class="text-gray-700 leading-relaxed">
         Green Earth is a global tree plantation initiative dedicated to fighting <br> 
         climate change. Since our start, we’ve planted over 500,000 trees <br> 
@@ -113,6 +132,7 @@
     </div>
   </div>
 </section>
+
 <!-- Our Impact section start here -->
 <section class="bg-[#CFF0DC] py-20">
   <h1 class="text-center text-4xl font-bold">Our Impact</h1>
@@ -139,14 +159,39 @@
   </div>
 </section>
 
-<!-- Plant a Tree Today section start here -->
- <section class="bg-[#166534]">
+<section class="bg-[#166534] py-20">
+  <h2 class="text-center text-white font-bold text-4xl mb-10">Plant a Tree Today</h2>
 
- </section>
+  <div class="max-w-md mx-auto bg-[#15803D] p-8 rounded-xl shadow-lg flex flex-col gap-5">
+    <!-- Name -->
+    <input type="text" placeholder="Your Name" 
+           class="p-3 rounded-md border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-green-400" />
 
+    <!-- Email -->
+    <input type="email" placeholder="Your Email Address" 
+           class="p-3 rounded-md border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-green-400" />
 
+    <!-- Number of Trees Dropdown -->
+    <select class="p-3 rounded-md border border-gray-200 bg-white text-gray-800 focus:outline-none focus:ring-2 focus:ring-green-400">
+      <option value="">Select Number of Trees</option>
+      <option value="1">Fruit Trees</option>
+      <option value="2">Flowering Trees</option>
+      <option value="3">Shade Trees</option>
+      <option value="4">Medicinal Trees</option>
+      <option value="5">Timber Trees</option>
+      <option value="6">Evergreen Tree</option>
+      <option value="7">Ornamental Plant</option>
+      <option value="8">Bamboo</option>
+      <option value="9">Climber</option>
+      <option value="10">Aquatic Plant</option>
+    </select>
 
-
+    <!-- Button -->
+    <button class="bg-[#FACC15] text-[#15803D] font-bold py-3 rounded-md hover:bg-green-600 transition-colors">
+      Donate Now
+    </button>
+  </div>
+</section>
 
 
 <footer class="bg-[#14532D] text-white text-center p-6 ">
