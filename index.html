@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Earth</title>
+    <!-- tailwind and Daisy  -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header>
+        <div class="navbar bg-[#15803D] shadow-sm ">
+          <div class="navbar-start ">
+            <span class=" text-white text-xl ">Green Earth</span>
+          </div>
+          <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal text-white px-1">
+              <li><a>About</a></li>
+              <li><a>Gallery</a>
+              </li>
+              <li><a>Plant a Tree</a></li>
+            </ul>
+          </div>
+          <div class="navbar-end ">
+            <a class="btn rounded-2xl bg-[#FACC15]  text-[#15803D]">Plant a Tree</a>
+          </div>
+        </div>
+    </header>
+
+  <section class="bg-[#CFF0DC] relative py-20 flex flex-col md:flex-row justify-center items-center text-center overflow-hidden">
+    <!-- Left Image -->
+    <img src="./assets/hero-leaf1.png" alt="Leaf Left" 
+        class="h-64 w-auto mb-10 md:mb-0 py-0 md:absolute md:left-0 md:top-1/2 md:transform md:-translate-y-1/2">
+    <!-- Center Text -->
+    <div class="z-10 text-center space-y-5">
+      <h2 class="text-2xl font-bold text-[#1F2937]">Plant a Tree, Grow a Future</h2>
+      <p class="text-[#1F2937]">Join our mission to plant 1 million trees and make the Earth greener for future generations.</p>
+      <button class="btn rounded-2xl bg-[#FACC15] text-[#15803D]">Get Started</button>
+    </div>
+    
+    <!-- Right Image -->
+    <img src="./assets/hero-leaf2.png" alt="Leaf Right" 
+        class="h-64 w-auto mt-10 md:mt-0 py-0 md:absolute md:right-0 md:top-1/2 md:transform md:-translate-y-1/2">
+
+  </section>
+
+  <!-- Choose Your Trees Section -->
+  <section class="bg-[#F0FDF4] py-10">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+
+      <!-- Categories Sidebar -->
+      <aside class="col-span-2 bg-[#F0FDF4] p-10">
+        <div id="category-Container">
+          <h2 class="text-2xl font-bold mb-4 text-[#1F2937] py-10">Categories</h2>
+          <button class="btn rounded-2xl bg-[#15803D] text-white mb-4" onclick="loadCategories()">All Trees</button>
+          <ul id="categoriesList" class="list-none list-inside text-gray-700 space-y-2">
+            <!-- Categories will load here -->
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Plants Container -->
+      <div class="choose-container col-span-7">
+        <h2 class="text-3xl font-bold text-center py-10 mt-10 text-[#1F2937]">Choose Your Trees</h2>
+        <div id="plantsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Plants will load here -->
+        </div>
+      </div>
+
+      <!-- Cart Sidebar -->
+      <aside class="col-span-3 p-10 mt-30">
+        <div class="bg-white shadow-md rounded-lg p-6">
+          <h2 class="text-2xl font-bold mb-4">Your Cart</h2>
+          <ul id="cartList" class="list-disc list-inside mb-4 ">
+            <!-- Cart items will appear here -->
+          </ul>
+          <div class="flex justify-between items-center mt-4">
+            <span class="text-black font-semibold">Total:</span>
+            <span id="cartTotal" class="text-green-600 font-bold">৳0.00</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+<!-- About the Campaign start section here -->
+<section class="bg-[#F0FDF4] py-20">
+  <h2 class="text-center font-bold  text-4xl py-10">About the Campaign</h2>
+  
+  <div class="flex flex-row justify-end items-center gap-8 px-10"> 
+    <!-- Image -->
+    <div class="shrink-0">
+      <img src="./assets/about.png" alt="About Campaign" 
+           class="w-[400px] h-[350px] object-cover rounded-xl shadow-md" />
+    </div>
+
+    <!-- Text (Right side, left aligned) -->
+    <div class="w-[500px] text-left">
+      <p class="text-gray-700 leading-relaxed">
+        Green Earth is a global tree plantation initiative dedicated to fighting <br> 
+        climate change. Since our start, we’ve planted over 500,000 trees <br> 
+        worldwide. By joining our campaign, you help restore forests, create <br> 
+        habitats for wildlife, and combat global warming.
+      </p>
+
+      <!-- List -->
+      <ul class="py-5 list-disc list-inside text-gray-800 space-y-2">
+        <li>Restoration of natural habitats</li>
+        <li>Improvement of air quality</li>
+        <li>Support for local communities</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- Our Impact section start here -->
+<section class="bg-[#CFF0DC] py-20">
+  <h1 class="text-center text-4xl font-bold">Our Impact</h1>
+
+  <!-- Grid for impact cards -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10 px-10 text-center">
+    <!-- Card 1 -->
+    <div class="bg-white p-10 rounded-xl shadow-md">
+      <h2 class="text-3xl font-bold text-green-700">500K+</h2>
+      <span class="block text-gray-600 mt-2">Trees Planted</span>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white p-10 rounded-xl shadow-md">
+      <h2 class="text-3xl font-bold text-green-700">120+</h2>
+      <span class="block text-gray-600 mt-2">Communities Supported</span>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white p-10 rounded-xl shadow-md">
+      <h2 class="text-3xl font-bold text-green-700">30+</h2>
+      <span class="block text-gray-600 mt-2">Countries Reached</span>
+    </div>
+  </div>
+</section>
+
+<!-- Plant a Tree Today section start here -->
+ <section class="bg-[#166534]">
+
+ </section>
+
+
+
+
+
+
+<footer class="bg-[#14532D] text-white text-center p-6 ">
+  © 2025 GreenEarth. All rights reserved.
+</footer>
+
+
+<script src="./script/javascript.js"></script>
+
+
+</body>
+
+</html>
