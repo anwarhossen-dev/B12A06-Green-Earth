@@ -38,43 +38,43 @@ https://openapi.programming-hero.com/api/plant/1
 
 ## ✅ Main Requirements
 
-#### 1) Navbar
+#### 1 Navbar
 
 - Website **logo/name** on the **left**
 - **Menu items** in the **center**
 - **Plant a Tree button** on the **right**
 
-#### 2) Banner
+#### 2 Banner
 
 - A **background image**
 - A **title** and **subtitle**
 - A **centered button**
 
-#### 3) About Campaign
+#### 3 About Campaign
 
 - **Section heading**
 - **Image on the left**, **text on the right**
 
-#### 4) Our Impact Section
+#### 4 Our Impact Section
 
 - Show **3 cards** with campaign **statistics**
 
-#### 5) Plant a Tree Today Section & Footer
+#### 5 Plant a Tree Today Section & Footer
 
 - **Form**: Name, Email, Number of Trees
 - **Footer** with copyright info
 
-#### 6) Responsiveness
+#### 6 Responsiveness
 
 - Website must be **mobile responsive**
 
 ---
 
-#### 7) Create a README file to answer the following question-
+#### 7 Create a README file to answer the following question-
 
-#### 1) What is the difference between var, let, and const?
+#### 1 What is the difference between var, let, and const?
 
-## 1) Answer
+## 1 Answer
 
 Var, let, and const are the three keywords used to declare variables in JavaScript. The main differences between them are:
 
@@ -106,9 +106,9 @@ Hoisting ✅ Either (value remains undefined) ❌ Either (but throws ReferenceEr
 Export to Sheets
 Typically, in modern JavaScript (ES6+) development, let and const are used instead of var. If the value of the variable does not need to be changed, then const should be used, as it makes the code safer and simpler to understand. If the value needs to be changed, then let is used.
 
-#### 2) What is the difference between map(), forEach(), and filter()?
+#### 2 What is the difference between map(), forEach(), and filter()?
 
-## 2) Answer
+## 2 Answer
 
 map(), forEach(), and filter() - These are all methods used to operate on arrays in JavaScript. The main difference between them is what they return and what their purpose is.
 
@@ -159,9 +159,9 @@ Returns undefined A new array A new array
 Purpose Side-effects Iteration Transformation Selection
 Does not change the original array (but may change the elements inside) No No
 
-#### 3) What are arrow functions in ES6?
+#### 3 What are arrow functions in ES6?
 
-## 3) Answer
+## 3 Answer
 
 Arrow Functions are a new feature of ES6 (ECMAScript 2015), which is a shorthand way of writing functions. It uses the => (arrow) symbol, hence the name.
 
@@ -231,9 +231,9 @@ Cannot use the yield keyword.
 
 In short, arrow functions make code more concise, straightforward, and modern, especially when dealing with this context.
 
-#### 4) How does destructuring assignment work in ES6?
+#### 4 How does destructuring assignment work in ES6?
 
-## 4) Answer
+## 4 Answer
 
 Array Destructuring
 In array destructuring, we use square brackets [] and assign the elements of the array to variables according to their position or index.
@@ -320,9 +320,9 @@ displayDetails(person); // Output: Name: Jahid, Age: 25
 JavaScript Destructuring Bangla Tutorial
 This video discusses the use and syntax of destructuring assignments in detail.
 
-#### 5) Explain template literals in ES6. How are they different from string concatenation?
+#### 5 Explain template literals in ES6. How are they different from string concatenation?
 
-## 5) Answer
+## 5 Answer
 
 Template Literals are a feature of ES6, which is a modern and flexible way to write strings. It is written with backticks (`) instead of single (') or double quotes (") like regular strings. Its main advantage is that variables and expressions can be easily embedded in it, which is much more convenient than string concatenation.
 
@@ -405,20 +405,20 @@ Display in a 3-column card layout.
 
 ## 🧪 Challenges
 
-    1) Add to Cart
+    1 Add to Cart
     Clicking Add to Cart: - Adds the tree to Cart List
                           - Shows tree name
 
-    2) Total Calculation
+    2 Total Calculation
     Calculate total price of trees in cart.
 
-    3) Remove from Cart
+    3 Remove from Cart
     Clicking ❌ removes tree and deducts price from total.
 
-    4) Loading Spinner
+    4 Loading Spinner
     Show spinner while data is loading.
 
-    5) Active Button State
+    5 Active Button State
     Highlight active category button when selected.
 
 🧰 Technology Stack:
