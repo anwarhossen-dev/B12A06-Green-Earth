@@ -1,7 +1,3 @@
----
-🌴 API Endpoints
----
-
 1. Get 🌴All Plants
 
 ```bash
