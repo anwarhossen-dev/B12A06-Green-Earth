@@ -55,7 +55,7 @@ const displayPlants = (plants) => {
     card.className = "card bg-base-100 shadow-sm";
     card.innerHTML = `
       <figure class="px-5 pt-5">
-        <img src="${plant.image}" alt="${plant.name}" class="rounded-lg w-[250px]" />
+        <img src="${plant.image}" alt="${plant.name}" class="rounded-lg w-[350px] h-[200px]" />
       </figure>
       <div class="card-body text-left">   
         <h2 class="card-title cursor-pointer text-[#1F2937] hover:underline"
